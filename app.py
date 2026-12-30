@@ -8,7 +8,87 @@ st.set_page_config(
     page_title="Data Quality Checker",
     layout="wide"
 )
+st.markdown("""
+<style>
 
+/* Dashboard Background */
+.stApp {
+    background: #f0fdfa;
+    color: #1e293b;
+}
+
+/* Main Title */
+.stApp h1 {
+    background: linear-gradient(110deg, #4338ca, #0d9488);
+    color: white !important;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* Section Headings */
+.stApp h2, .stApp h3 {
+    color: #4338ca;
+    font-weight: 700;
+}
+
+/* Upload Box */
+[data-testid="stFileUploaderDropzone"] {
+    background: #e0f2fe;
+    border: 2px dashed #0d9488;
+    border-radius: 15px;
+}
+
+/* KPI Cards */
+[data-testid="stMetric"] {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    border-left: 5px solid #0d9488;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+[data-testid="stMetricValue"] {
+    color: #4338ca;
+    font-weight: 800;
+}
+
+/* Buttons */
+.stButton button,
+.stDownloadButton button {
+    background: linear-gradient(90deg, #4338ca, #0d9488);
+    color: white !important;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+/* Success Messages */
+.stSuccess {
+    background: #dcfce7;
+    border-left: 5px solid #16a34a;
+}
+
+/* Warning Messages */
+.stWarning {
+    background: #fef3c7;
+    border-left: 5px solid #f59e0b;
+}
+
+/* Error Messages */
+.stError {
+    background: #fee2e2;
+    border-left: 5px solid #dc2626;
+}
+
+/* Data Table */
+[data-testid="stDataFrame"] {
+    border: 1px solid #99f6e4;
+    border-radius: 12px;
+}
+
+</style>
+""", unsafe_allow_html=True)
 st.title("Automated Data Quality Checker")
 
 st.write("Upload your dataset to detect data quality issues.")
